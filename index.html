@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Pro 2026 - Con Cronómetro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>SUDOKU MASTER</h1>
+
+    <!-- Visualización del tiempo -->
+    <div class="timer-container" id="timer">00:00</div>
+
+    <div id="grid" class="sudoku-board"></div>
+
+    <div class="controls">
+        <button class="btn-validate" onclick="validarPartida()">Validar mi partida</button>
+        <button class="btn-solve" onclick="resolverAutomatico()">Resolver por mí</button>
+        <button class="btn-reset" onclick="nuevaPartida()">Reiniciar</button>
+    </div>
+
+    <p id="status">Haz tu primer movimiento para empezar el tiempo</p>
+
+    <script src="sudoku.js"></script>
+</body>
+</html>
